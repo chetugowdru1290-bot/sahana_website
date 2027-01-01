@@ -4,7 +4,7 @@ import { ShoppingCart, MessageCircle, Star, ArrowLeft, Plus, Minus, Package, Flo
 import { products } from '../data/products'
 import { useCart } from '../context/CartContext'
 import ProductCard from '../components/ProductCard'
-import { openWhatsApp } from '../utils/whatsapp'
+import { openWhatsApp, buildProductMessage } from '../utils/whatsapp'
 
 const colorDots: Record<string, string> = {
   Pink: '#F5A0C0', Red: '#E05252', White: '#F5F5F5', Purple: '#9B72CF',
@@ -49,8 +49,15 @@ export default function ProductDetailPage() {
   }
 
   const handleWhatsAppOrder = () => {
-    const msg = `🌸 SAHANA FLOWERS – PRODUCT ENQUIRY 🌸\n\nProduct: ${product.name}\nColor: ${selectedColor}\nQuantity: ${qty}\nPrice: ₹${product.price} × ${qty} = ₹${product.price * qty}\n${customMessage ? `Message: ${customMessage}` : ''}\n${specialNotes ? `Notes: ${specialNotes}` : ''}\n\nPlease help me place this order. Thank you! 🌺`
-    openWhatsApp(msg)
+    openWhatsApp(buildProductMessage(
+      product.name,
+      product.price,
+      qty,
+      selectedColor,
+      customMessage,
+      specialNotes,
+      product.categoryType,
+    ))
   }
 
   return (

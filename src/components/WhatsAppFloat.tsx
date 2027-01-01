@@ -1,9 +1,14 @@
 import { MessageCircle } from 'lucide-react'
+import { WHATSAPP_NUMBER } from '../utils/whatsapp'
+
+const msg = encodeURIComponent(
+  'Hi Sahana Flowers! 🌸 I\'d love to know more about your handmade bouquets and keychains. Please help me.',
+)
 
 export default function WhatsAppFloat() {
   return (
     <a
-      href="https://wa.me/YOURNUMBER?text=Hi%20Sahana%20Flowers!%20I%27d%20love%20to%20know%20more%20about%20your%20handmade%20bouquets%20and%20keychains%20%F0%9F%8C%B8"
+      href={`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`}
       target="_blank"
       rel="noopener noreferrer"
       className="whatsapp-float group"

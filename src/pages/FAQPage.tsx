@@ -1,6 +1,9 @@
 import { useState } from 'react'
 import { ChevronDown, MessageCircle } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { WHATSAPP_NUMBER } from '../utils/whatsapp'
+
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I have a question about your products.')}`
 
 const faqs = [
   {
@@ -111,7 +114,7 @@ export default function FAQPage() {
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <a
-              href="https://wa.me/YOURNUMBER"
+              href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-green text-sm"

@@ -2,6 +2,9 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, Sparkles, Star, ChevronDown, MessageCircle, Flower2, Key } from 'lucide-react'
 import { products, testimonials } from '../data/products'
 import ProductCard from '../components/ProductCard'
+import { WHATSAPP_NUMBER } from '../utils/whatsapp'
+
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I\'d like to enquire about your handmade bouquets and keychains.')}`
 
 const BRAND_PROMISES = [
   { icon: '🌸', text: '100% Handmade' },
@@ -26,8 +29,8 @@ export default function HomePage() {
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=1800&q=85"
-            alt="Beautiful handmade flower bouquet"
+            src="/images/hero/hero-main.jpg"
+            alt="Sahana Flowers – handmade bouquets and keychains"
             className="w-full h-full object-cover object-center"
           />
           <div className="hero-overlay absolute inset-0" />
@@ -354,7 +357,7 @@ export default function HomePage() {
             <div className="flex flex-wrap gap-3">
               <Link to="/about" className="btn-secondary text-sm">Our Story</Link>
               <a
-                href="https://wa.me/YOURNUMBER"
+                href={WA_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-green text-sm"

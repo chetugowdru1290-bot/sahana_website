@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { MessageCircle, Instagram, Mail, Flower2, Send, Key } from 'lucide-react'
-import { openWhatsApp } from '../utils/whatsapp'
+import { openWhatsApp, WHATSAPP_NUMBER, WHATSAPP_DISPLAY, INSTAGRAM_URL, BUSINESS_EMAIL } from '../utils/whatsapp'
+
+const WA_ENQUIRY = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I\'d like to enquire about your handmade bouquets and keychains. Please help me.')}`
 
 export default function ContactPage() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
@@ -8,7 +10,12 @@ export default function ContactPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    const msg = `🌸 SAHANA FLOWERS – ENQUIRY\n\nName: ${form.name}\nEmail: ${form.email || 'N/A'}\nSubject: ${form.subject}\n\nMessage:\n${form.message}\n\nThank you!`
+    const msg =
+      `🌸 *SAHANA FLOWERS — ENQUIRY*\n\n` +
+      `Name   : ${form.name}\n` +
+      `Email  : ${form.email || 'N/A'}\n` +
+      `Subject: ${form.subject}\n\n` +
+      `Message:\n${form.message}\n\nThank you!`
     openWhatsApp(msg)
     setSent(true)
   }
@@ -43,8 +50,8 @@ export default function ContactPage() {
 
               {/* WhatsApp */}
               <div className="flex items-start gap-4 bg-white rounded-3xl p-5
-                              shadow-[0_2px_16px_rgba(73,58,54,0.08)] hover:shadow-[0_6px_24px_rgba(73,58,54,0.12)]
-                              transition-shadow">
+                              shadow-[0_2px_16px_rgba(73,58,54,0.08)]
+                              hover:shadow-[0_6px_24px_rgba(73,58,54,0.12)] transition-shadow">
                 <div className="w-12 h-12 rounded-2xl bg-[#25D366] flex items-center justify-center flex-shrink-0">
                   <MessageCircle size={22} className="text-white" />
                 </div>
@@ -53,17 +60,21 @@ export default function ContactPage() {
                   <p className="text-xs text-[#8A7570] mb-2 leading-relaxed">
                     Chat directly for orders, custom bouquet requests and enquiries
                   </p>
-                  <a href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer"
-                    className="text-xs text-[#25D366] font-bold hover:underline">
-                    [ Your WhatsApp Number ]
+                  <a
+                    href={WA_ENQUIRY}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs text-[#25D366] font-bold hover:underline"
+                  >
+                    +91 {WHATSAPP_DISPLAY}
                   </a>
                 </div>
               </div>
 
               {/* Instagram */}
               <div className="flex items-start gap-4 bg-white rounded-3xl p-5
-                              shadow-[0_2px_16px_rgba(73,58,54,0.08)] hover:shadow-[0_6px_24px_rgba(73,58,54,0.12)]
-                              transition-shadow">
+                              shadow-[0_2px_16px_rgba(73,58,54,0.08)]
+                              hover:shadow-[0_6px_24px_rgba(73,58,54,0.12)] transition-shadow">
                 <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#f09433] via-[#e6683c] to-[#bc1888]
                                 flex items-center justify-center flex-shrink-0">
                   <Instagram size={22} className="text-white" />
@@ -73,16 +84,21 @@ export default function ContactPage() {
                   <p className="text-xs text-[#8A7570] mb-2 leading-relaxed">
                     Follow us for new designs, behind-the-scenes and flower inspiration
                   </p>
-                  <a href="#" className="text-xs text-[#D99BAE] font-bold hover:underline">
-                    @SahanaFlowers [ Your Handle ]
+                  <a
+                    href={INSTAGRAM_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs text-[#D99BAE] font-bold hover:underline"
+                  >
+                    @just_fluffora
                   </a>
                 </div>
               </div>
 
               {/* Email */}
               <div className="flex items-start gap-4 bg-white rounded-3xl p-5
-                              shadow-[0_2px_16px_rgba(73,58,54,0.08)] hover:shadow-[0_6px_24px_rgba(73,58,54,0.12)]
-                              transition-shadow">
+                              shadow-[0_2px_16px_rgba(73,58,54,0.08)]
+                              hover:shadow-[0_6px_24px_rgba(73,58,54,0.12)] transition-shadow">
                 <div className="w-12 h-12 rounded-2xl bg-[#F5DCE3] flex items-center justify-center flex-shrink-0">
                   <Mail size={22} className="text-[#D99BAE]" />
                 </div>
@@ -91,15 +107,20 @@ export default function ContactPage() {
                   <p className="text-xs text-[#8A7570] mb-2 leading-relaxed">
                     For detailed enquiries, collaborations and business queries
                   </p>
-                  <span className="text-xs text-[#D99BAE] font-bold">[ Your Business Email ]</span>
+                  <a
+                    href={`mailto:${BUSINESS_EMAIL}`}
+                    className="text-xs text-[#D99BAE] font-bold hover:underline"
+                  >
+                    {BUSINESS_EMAIL}
+                  </a>
                 </div>
               </div>
             </div>
 
-            {/* What we make callout */}
+            {/* What we make */}
             <div className="bg-white rounded-3xl p-5 shadow-[0_2px_16px_rgba(73,58,54,0.08)]">
               <p className="text-xs text-[#A8B5A0] font-bold uppercase tracking-widest mb-3">We make</p>
-              <div className="flex gap-4">
+              <div className="flex gap-6">
                 <div className="flex items-center gap-2">
                   <Flower2 size={16} className="text-[#D99BAE]" />
                   <span className="text-sm font-semibold text-[#493A36]">Handmade Bouquets</span>
@@ -112,7 +133,7 @@ export default function ContactPage() {
             </div>
 
             <a
-              href="https://wa.me/YOURNUMBER?text=Hi%20Sahana%20Flowers!%20I%27d%20love%20to%20enquire%20about%20your%20handmade%20bouquets%20and%20keychains%20%F0%9F%8C%B8"
+              href={WA_ENQUIRY}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-green mt-6"
@@ -131,7 +152,7 @@ export default function ContactPage() {
                 <div className="text-5xl mb-4">🌸</div>
                 <h3 className="font-serif text-xl text-[#493A36] font-bold mb-2">Message Sent!</h3>
                 <p className="text-[#8A7570] text-sm leading-relaxed max-w-xs mx-auto">
-                  Your enquiry has been forwarded to WhatsApp. We'll be in touch very soon!
+                  Your enquiry has been sent to us on WhatsApp. We'll reply very soon!
                 </p>
               </div>
             ) : (
@@ -162,6 +183,7 @@ export default function ContactPage() {
                     />
                   </div>
                 </div>
+
                 <div>
                   <label className="block text-sm font-semibold text-[#493A36] mb-1.5">
                     Subject <span className="text-[#D99BAE]">*</span>
@@ -181,6 +203,7 @@ export default function ContactPage() {
                     <option value="Other">Other</option>
                   </select>
                 </div>
+
                 <div>
                   <label className="block text-sm font-semibold text-[#493A36] mb-1.5">
                     Message <span className="text-[#D99BAE]">*</span>
@@ -194,9 +217,14 @@ export default function ContactPage() {
                     className="input-field resize-none"
                   />
                 </div>
+
                 <button type="submit" className="btn-primary w-full py-3.5 justify-center">
                   <Send size={15} /> Send via WhatsApp
                 </button>
+
+                <p className="text-xs text-[#A8B5A0] text-center">
+                  Your message will be sent directly to us on WhatsApp.
+                </p>
               </form>
             )}
           </div>

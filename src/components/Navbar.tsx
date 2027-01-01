@@ -2,6 +2,9 @@ import React, { useState, useEffect } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { ShoppingCart, Search, MessageCircle, Menu, X, Flower2 } from 'lucide-react'
 import { useCart } from '../context/CartContext'
+import { WHATSAPP_NUMBER, WHATSAPP_DISPLAY } from '../utils/whatsapp'
+
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I\'d love to know more about your handmade bouquets and keychains.')}`
 
 const NAV_LINKS = [
   { label: 'Home',         to: '/' },
@@ -139,13 +142,13 @@ export default function Navbar() {
 
             {/* WhatsApp — desktop */}
             <a
-              href="https://wa.me/YOURNUMBER"
+              href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:flex items-center gap-1.5 bg-[#25D366] hover:bg-[#1db955]
                          text-white text-xs font-bold px-4 py-2 rounded-full
                          transition-all hover:-translate-y-0.5 shadow-sm"
-              aria-label="WhatsApp"
+              aria-label={`WhatsApp ${WHATSAPP_DISPLAY}`}
             >
               <MessageCircle size={13} />
               <span className="hidden md:inline">WhatsApp</span>
@@ -179,7 +182,7 @@ export default function Navbar() {
               ))}
               <div className="mt-3 px-4">
                 <a
-                  href="https://wa.me/YOURNUMBER"
+                  href={WA_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-green text-xs py-2.5 w-full"

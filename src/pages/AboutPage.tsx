@@ -1,5 +1,8 @@
 import { Link } from 'react-router-dom'
 import { Heart, Sparkles, Award, Flower2, Key, MessageCircle } from 'lucide-react'
+import { WHATSAPP_NUMBER } from '../utils/whatsapp'
+
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I\'d love to know more about your handmade creations.')}`
 
 const values = [
   {
@@ -199,7 +202,7 @@ export default function AboutPage() {
           <div className="flex flex-wrap gap-3 justify-center">
             <Link to="/shop" className="btn-primary">Shop Now</Link>
             <a
-              href="https://wa.me/YOURNUMBER"
+              href={WA_LINK}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-green"
