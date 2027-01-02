@@ -1,8 +1,8 @@
-import { Link } from 'react-router-dom'
+﻿import { Link } from 'react-router-dom'
 import { Heart, Sparkles, Award, Flower2, Key, MessageCircle } from 'lucide-react'
 import { WHATSAPP_NUMBER } from '../utils/whatsapp'
 
-const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I\'d love to know more about your handmade creations.')}`
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! ðŸŒ¸ I\'d love to know more about your handmade creations.')}`
 
 const values = [
   {
@@ -26,7 +26,7 @@ const values = [
   {
     icon: Flower2,
     title: 'Lasts Forever',
-    desc: 'Our handmade flowers never wilt, fade or lose their beauty — a gift that keeps giving.',
+    desc: 'Our handmade flowers never wilt, fade or lose their beauty â€” a gift that keeps giving.',
     color: 'bg-[#F5DCE3] text-[#D99BAE]',
   },
 ]
@@ -42,11 +42,11 @@ export default function AboutPage() {
   return (
     <div className="pt-16 md:pt-20 min-h-screen bg-[#FFF9F3]">
 
-      {/* ── Hero ─────────────────────────────────── */}
+      {/* â”€â”€ Hero â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
       <div className="relative py-28 overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1543957374-ce9b1a3e1a89?w=1600&q=80"
+            src="/images/hero/hero-about.jpg"
             alt="About Sahana Flowers"
             className="w-full h-full object-cover"
           />
@@ -58,7 +58,7 @@ export default function AboutPage() {
             <Flower2 size={11} /> Our Story
           </div>
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl text-white font-bold mb-5 leading-tight">
-            More Than Flowers —<br />
+            More Than Flowers â€”<br />
             <em className="text-[#D99BAE] not-italic">A Little Piece of Art.</em>
           </h1>
           <p className="text-white/75 text-lg leading-relaxed">
@@ -67,7 +67,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* ── Stats Strip ──────────────────────────── */}
+      {/* â”€â”€ Stats Strip â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
       <div className="bg-[#D99BAE]">
         <div className="max-w-4xl mx-auto px-5 py-5">
           <div className="grid grid-cols-4 gap-4 text-center text-white">
@@ -81,7 +81,7 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* ── Our Story ────────────────────────────── */}
+      {/* â”€â”€ Our Story â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
       <section className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
           <div>
@@ -95,12 +95,12 @@ export default function AboutPage() {
               Every bouquet and keychain is thoughtfully crafted with creativity, patience and love.
             </p>
             <p className="text-[#8A7570] leading-relaxed mb-4 text-sm">
-              We pour our heart into every single creation — from the shape of each satin petal
+              We pour our heart into every single creation â€” from the shape of each satin petal
               to the final ribbon bow, and from each crochet stitch to the last bead on a keychain.
             </p>
             <p className="text-[#8A7570] leading-relaxed mb-8 text-sm">
               Whether you are celebrating a birthday, anniversary, wedding or simply want to surprise
-              someone special — we have the perfect handmade creation for every occasion.
+              someone special â€” we have the perfect handmade creation for every occasion.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link to="/shop" className="btn-primary">Shop Our Collection</Link>
@@ -110,7 +110,7 @@ export default function AboutPage() {
 
           <div className="relative">
             <img
-              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80"
+              src="/images/hero/hero-about-story.jpg"
               alt="Handmade flower bouquet"
               className="rounded-3xl shadow-xl w-full h-[420px] object-cover"
             />
@@ -126,7 +126,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── What We Make ─────────────────────────── */}
+      {/* â”€â”€ What We Make â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
       <section className="bg-[#F5DCE3]/30 py-16">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="text-center mb-12">
@@ -145,7 +145,7 @@ export default function AboutPage() {
               </p>
               <Link to="/shop?category=Handmade+Bouquets"
                 className="text-[#D99BAE] text-xs font-bold hover:text-[#c4849a] transition-colors">
-                Browse 15 Bouquets →
+                Browse 15 Bouquets â†’
               </Link>
             </div>
             <div className="bg-white rounded-3xl p-7 shadow-[0_2px_16px_rgba(73,58,54,0.08)] text-center hover:shadow-[0_8px_32px_rgba(73,58,54,0.13)] transition-shadow">
@@ -155,18 +155,18 @@ export default function AboutPage() {
               <h3 className="font-serif text-xl text-[#493A36] font-bold mb-2">Handmade Keychains</h3>
               <p className="text-sm text-[#8A7570] leading-relaxed mb-4">
                 Crochet flowers, velvet roses, resin pressed flowers, name initials and more.
-                15 unique designs — perfect gifts and accessories.
+                15 unique designs â€” perfect gifts and accessories.
               </p>
               <Link to="/shop?category=Handmade+Keychains"
                 className="text-[#D99BAE] text-xs font-bold hover:text-[#c4849a] transition-colors">
-                Browse 15 Keychains →
+                Browse 15 Keychains â†’
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── Our Values ───────────────────────────── */}
+      {/* â”€â”€ Our Values â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
       <section className="py-16 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="text-center mb-12">
           <p className="section-label mb-3">What We Believe In</p>
@@ -188,12 +188,12 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ── CTA ──────────────────────────────────── */}
+      {/* â”€â”€ CTA â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
       <section className="bg-gradient-to-br from-[#F5DCE3] to-[#EADCCB] py-16">
         <div className="max-w-2xl mx-auto px-5 text-center">
-          <div className="text-4xl mb-5">🌸</div>
+          <div className="text-4xl mb-5">ðŸŒ¸</div>
           <h2 className="section-heading text-3xl md:text-4xl mb-4">
-            "Not Just Flowers —<br />
+            "Not Just Flowers â€”<br />
             <em className="text-[#D99BAE] not-italic">Handmade Happiness."</em>
           </h2>
           <p className="text-[#8A7570] text-sm leading-relaxed mb-8 max-w-md mx-auto">

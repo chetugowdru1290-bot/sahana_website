@@ -1,17 +1,17 @@
-import { Link } from 'react-router-dom'
+﻿import { Link } from 'react-router-dom'
 import { ArrowRight, Sparkles, Star, ChevronDown, MessageCircle, Flower2, Key } from 'lucide-react'
 import { products, testimonials } from '../data/products'
 import ProductCard from '../components/ProductCard'
 import { WHATSAPP_NUMBER } from '../utils/whatsapp'
 
-const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! 🌸 I\'d like to enquire about your handmade bouquets and keychains.')}`
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Sahana Flowers! ðŸŒ¸ I\'d like to enquire about your handmade bouquets and keychains.')}`
 
 const BRAND_PROMISES = [
-  { icon: '🌸', text: '100% Handmade' },
-  { icon: '💎', text: 'Premium Quality' },
-  { icon: '🎁', text: 'Perfect for Gifting' },
-  { icon: '✨', text: 'Lasts Forever' },
-  { icon: '🚚', text: 'Delivered with Care' },
+  { icon: 'ðŸŒ¸', text: '100% Handmade' },
+  { icon: 'ðŸ’Ž', text: 'Premium Quality' },
+  { icon: 'ðŸŽ', text: 'Perfect for Gifting' },
+  { icon: 'âœ¨', text: 'Lasts Forever' },
+  { icon: 'ðŸšš', text: 'Delivered with Care' },
 ]
 
 export default function HomePage() {
@@ -23,14 +23,14 @@ export default function HomePage() {
   return (
     <div className="pt-16 md:pt-20">
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           HERO
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
             src="/images/hero/hero-main.jpg"
-            alt="Sahana Flowers – handmade bouquets and keychains"
+            alt="Sahana Flowers â€“ handmade bouquets and keychains"
             className="w-full h-full object-cover object-center"
           />
           <div className="hero-overlay absolute inset-0" />
@@ -67,7 +67,7 @@ export default function HomePage() {
             </div>
 
             <p className="text-xs text-[#493A36]/50 italic tracking-wider font-medium">
-              Made by Hand · Designed with Love · Delivered with Care
+              Made by Hand Â· Designed with Love Â· Delivered with Care
             </p>
           </div>
         </div>
@@ -78,9 +78,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           BRAND PROMISE STRIP
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="bg-[#D99BAE] py-3.5">
         <div className="max-w-6xl mx-auto px-4">
           <div className="flex flex-wrap justify-center items-center gap-5 md:gap-10">
@@ -94,15 +94,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           TWO CATEGORY CARDS
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-20 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="text-center mb-12">
           <p className="section-label mb-3">What We Make</p>
           <h2 className="section-heading text-3xl md:text-4xl">Our Handmade Collections</h2>
           <p className="text-[#8A7570] mt-3 text-sm max-w-md mx-auto">
-            Everything here is 100% made by hand — with patience, creativity, and love.
+            Everything here is 100% made by hand â€” with patience, creativity, and love.
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export default function HomePage() {
             className="group relative rounded-3xl overflow-hidden h-80 sm:h-96 shadow-lg hover:shadow-2xl transition-all duration-500"
           >
             <img
-              src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=800&q=80"
+              src="/images/hero/hero-banner-bouquets.jpg"
               alt="Handmade Bouquets"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
@@ -141,7 +141,7 @@ export default function HomePage() {
             className="group relative rounded-3xl overflow-hidden h-80 sm:h-96 shadow-lg hover:shadow-2xl transition-all duration-500"
           >
             <img
-              src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=800&q=80"
+              src="/images/hero/hero-banner-keychains.jpg"
               alt="Handmade Keychains"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
@@ -164,9 +164,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           BEST SELLERS
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-16 bg-[#FFF9F3]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-end justify-between mb-10">
@@ -185,15 +185,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           BOUQUETS SPOTLIGHT
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-end justify-between mb-10">
             <div>
               <p className="section-label mb-2">Handmade with Petals</p>
-              <h2 className="section-heading text-3xl md:text-4xl">🌸 Bouquets</h2>
+              <h2 className="section-heading text-3xl md:text-4xl">ðŸŒ¸ Bouquets</h2>
             </div>
             <Link to="/shop?category=Handmade+Bouquets"
               className="text-[#D99BAE] hover:text-[#c4849a] text-sm font-semibold flex items-center gap-1 transition-colors">
@@ -206,13 +206,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           CUSTOM BOUQUET BANNER
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="relative py-24 overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=1600&q=80"
+            src="/images/hero/hero-custom-bouquet.jpg"
             alt="Custom bouquet"
             className="w-full h-full object-cover"
           />
@@ -228,7 +228,7 @@ export default function HomePage() {
           </h2>
           <p className="text-white/75 text-base mb-9 leading-relaxed">
             Pick your flowers, colors, size, wrapping and ribbon.
-            We handcraft it exactly the way you imagine — 100% personalized.
+            We handcraft it exactly the way you imagine â€” 100% personalized.
           </p>
           <Link to="/custom-bouquet" className="btn-primary text-sm py-4 px-10">
             Start Customizing <ArrowRight size={15} />
@@ -236,15 +236,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           KEYCHAINS SPOTLIGHT
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-16 bg-[#FFF9F3]">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-end justify-between mb-10">
             <div>
               <p className="section-label mb-2">Carry a Little Bloom</p>
-              <h2 className="section-heading text-3xl md:text-4xl">🔑 Keychains</h2>
+              <h2 className="section-heading text-3xl md:text-4xl">ðŸ”‘ Keychains</h2>
             </div>
             <Link to="/shop?category=Handmade+Keychains"
               className="text-[#D99BAE] hover:text-[#c4849a] text-sm font-semibold flex items-center gap-1 transition-colors">
@@ -257,15 +257,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           NEW ARRIVALS
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-16">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="flex items-end justify-between mb-10">
             <div>
               <p className="section-label mb-2">Just Dropped</p>
-              <h2 className="section-heading text-3xl md:text-4xl">New Arrivals ✦</h2>
+              <h2 className="section-heading text-3xl md:text-4xl">New Arrivals âœ¦</h2>
             </div>
             <Link to="/shop?filter=new-arrival"
               className="text-[#D99BAE] hover:text-[#c4849a] text-sm font-semibold flex items-center gap-1 transition-colors">
@@ -278,15 +278,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           TESTIMONIALS
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-20 bg-[#F5DCE3]/30">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
           <div className="text-center mb-12">
             <p className="section-label mb-3">Happy Customers</p>
-            <h2 className="section-heading text-3xl md:text-4xl">What They Say 💬</h2>
-            <p className="text-xs text-[#A8B5A0] mt-2 italic">Demo testimonials — for illustration</p>
+            <h2 className="section-heading text-3xl md:text-4xl">What They Say ðŸ’¬</h2>
+            <p className="text-xs text-[#A8B5A0] mt-2 italic">Demo testimonials â€” for illustration</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -318,15 +318,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ═══════════════════════════════════════════════
+      {/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
           ABOUT TEASER
-      ═══════════════════════════════════════════════ */}
+      â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */}
       <section className="py-20 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
 
           <div className="relative order-2 md:order-1">
             <img
-              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80"
+              src="/images/hero/hero-about-story.jpg"
               alt="About Sahana Flowers"
               className="w-full h-[440px] object-cover rounded-3xl shadow-xl"
             />
@@ -343,7 +343,7 @@ export default function HomePage() {
           <div className="order-1 md:order-2">
             <p className="section-label mb-3">Our Story</p>
             <h2 className="section-heading text-3xl md:text-4xl mb-5">
-              More Than Flowers —<br />
+              More Than Flowers â€”<br />
               <em className="text-[#D99BAE] not-italic">A Little Piece of Art.</em>
             </h2>
             <p className="text-[#8A7570] leading-relaxed mb-4 text-sm">
@@ -351,7 +351,7 @@ export default function HomePage() {
               Every bouquet and keychain is thoughtfully crafted with creativity, patience and love.
             </p>
             <p className="text-[#8A7570] leading-relaxed mb-8 text-sm">
-              Whether you're celebrating a birthday, anniversary, or simply want to surprise someone —
+              Whether you're celebrating a birthday, anniversary, or simply want to surprise someone â€”
               we have the perfect handmade creation waiting for you.
             </p>
             <div className="flex flex-wrap gap-3">

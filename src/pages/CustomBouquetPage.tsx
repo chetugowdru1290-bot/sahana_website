@@ -97,8 +97,8 @@ export default function CustomBouquetPage() {
       <div className="relative py-24 overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=1600&q=80"
-            alt="Custom bouquet"
+            src="/images/hero/hero-custom-bouquet.jpg"
+            alt="Create your custom handmade bouquet"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-[#493A36]/75" />
